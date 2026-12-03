@@ -1,0 +1,61 @@
+- generic [ref=f3e2]:
+  - generic [ref=f3e4]:
+    - banner [ref=f3e5]: "stg : v2.0.1(65)"
+    - main [ref=f3e6]:
+      - generic [ref=f3e8]:
+        - generic [ref=f3e13]:
+          - heading [level=2] [ref=f3e37]: superadmin
+          - heading [level=2] [ref=f3e38]: เข้าสู่ระบบ
+        - generic [ref=f3e17]:
+          - generic [ref=f3e18]:
+            - generic [ref=f3e19]:
+              - generic [ref=f3e20]: เบอร์โทรศัพท์
+              - generic [ref=f3e21]:
+                - button [ref=f3e39] [cursor=pointer]
+                - textbox [ref=f3e40]: "0825939826"
+                - group [aria-hidden]:
+                  - generic: เบอร์โทรศัพท์
+            - button [ref=f3e41] [cursor=pointer]: ขอรหัส OTP
+          - generic [ref=f3e27]:
+            - separator [ref=f3e28]:
+              - generic [ref=f3e29]: หรือลงชื่อเข้าใช้ด้วย
+            - button [ref=f3e42] [cursor=pointer]: อีเมล
+  - alert [ref=f3e44]:
+    - generic [ref=f3e48]: ส่งคำขอรหัสยืนยัน
+  - alert [ref=f3e1]
+  - dialog "กรอกรหัสที่ส่งไปยัง เบอร์โทรศัพท์ 082XXXX826 กรุณาเช็คข้อความของคุณเพื่อรับรหัสยืนยัน" [ref=f3e51]:
+    - heading "กรอกรหัสที่ส่งไปยัง เบอร์โทรศัพท์ 082XXXX826 กรุณาเช็คข้อความของคุณเพื่อรับรหัสยืนยัน" [level=2] [ref=f3e52]:
+      - generic [ref=f3e53]:
+        - heading "กรอกรหัสที่ส่งไปยัง" [level=2] [ref=f3e54]
+        - generic [ref=f3e55]: เบอร์โทรศัพท์ 082XXXX826
+        - generic [ref=f3e56]: กรุณาเช็คข้อความของคุณเพื่อรับรหัสยืนยัน
+    - generic [ref=f3e58]:
+      - textbox [active] [ref=f3e59]
+      - generic [ref=f3e60]:
+        - generic "otp digit 1" [ref=f3e61] [cursor=pointer]:
+          - heading [level=2]
+        - generic "otp digit 2" [ref=f3e62] [cursor=pointer]:
+          - heading [level=2]
+        - generic "otp digit 3" [ref=f3e63] [cursor=pointer]:
+          - heading [level=2]
+        - generic "otp digit 4" [ref=f3e64] [cursor=pointer]:
+          - heading [level=2]
+        - generic "otp digit 5" [ref=f3e65] [cursor=pointer]:
+          - heading [level=2]
+        - generic "otp digit 6" [ref=f3e66] [cursor=pointer]:
+          - heading [level=2]
+      - generic [ref=f3e67]:
+        - generic [ref=f3e68]: "Refcode :"
+        - generic [ref=f3e69]: mock-ref-code
+      - generic [ref=f3e71]:
+        - heading "1" [level=2] [ref=f3e73] [cursor=pointer]
+        - heading "2" [level=2] [ref=f3e75] [cursor=pointer]
+        - heading "3" [level=2] [ref=f3e77] [cursor=pointer]
+        - heading "4" [level=2] [ref=f3e79] [cursor=pointer]
+        - heading "5" [level=2] [ref=f3e81] [cursor=pointer]
+        - heading "6" [level=2] [ref=f3e83] [cursor=pointer]
+        - heading "7" [level=2] [ref=f3e85] [cursor=pointer]
+        - heading "8" [level=2] [ref=f3e87] [cursor=pointer]
+        - heading "9" [level=2] [ref=f3e89] [cursor=pointer]
+        - generic [ref=f3e90] [cursor=pointer]
+        - heading "0" [level=2] [ref=f3e94] [cursor=pointer]

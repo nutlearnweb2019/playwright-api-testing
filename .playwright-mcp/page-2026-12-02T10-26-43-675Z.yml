@@ -1,0 +1,185 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "JSONPlaceholder" [ref=e3] [cursor=pointer]:
+      - /url: /
+    - navigation "Primary" [ref=e4]:
+      - link "Guide" [ref=e5] [cursor=pointer]:
+        - /url: "#guide"
+      - link "Sponsors" [ref=e6] [cursor=pointer]:
+        - /url: "#sponsors"
+      - link "Blog" [ref=e7] [cursor=pointer]:
+        - /url: https://blog.typicode.com
+      - link "GitHub" [ref=e8] [cursor=pointer]:
+        - /url: https://github.com/typicode/jsonplaceholder
+      - link "My JSON Server" [ref=e9] [cursor=pointer]:
+        - /url: https://my-json-server.typicode.com
+  - main [ref=e10]:
+    - generic [ref=e11]:
+      - paragraph [ref=e12]: The free fake REST API, since 2013
+      - heading "Fake data you can rely on." [level=1] [ref=e13]
+      - paragraph [ref=e14]: "JSONPlaceholder is a free online REST API that you can use whenever you need some fake data: in documentation and tutorials, in code examples, in a quick prototype, or simply to test things locally."
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - term [ref=e17]: 120 billion requests / month
+          - definition [ref=e18]:
+            - text: Free for everyone, and it stays that way.
+            - strong [ref=e19]: No signup, no API key.
+        - generic [ref=e20]:
+          - term [ref=e21]: Since 2013
+          - definition [ref=e22]:
+            - text: Same routes, same responses.
+            - strong [ref=e23]: Code written against it a decade ago still works.
+      - paragraph [ref=e24]:
+        - button "https://jsonplaceholder.typicode.com" [ref=e25]
+      - paragraph [ref=e32]:
+        - generic [ref=e33]: Powered by
+        - link "json-server ★ 75.7k" [ref=e34] [cursor=pointer]:
+          - /url: https://github.com/typicode/json-server
+          - generic [ref=e35]: json-server
+          - generic [ref=e36]: ★ 75.7k
+        - link "lowdb ★ 22.6k" [ref=e37] [cursor=pointer]:
+          - /url: https://github.com/typicode/lowdb
+          - generic [ref=e38]: lowdb
+          - generic [ref=e39]: ★ 22.6k
+    - generic [ref=e40]:
+      - heading "Sponsors" [level=2] [ref=e41]
+      - paragraph [ref=e42]:
+        - text: JSONPlaceholder is supported by the following companies and
+        - link "sponsors" [ref=e43] [cursor=pointer]:
+          - /url: https://github.com/sponsors/typicode
+        - text: on GitHub.
+      - generic [ref=e44]:
+        - link [ref=e45] [cursor=pointer]:
+          - /url: https://mockend.com
+          - img "Mockend" [ref=e46]
+        - link [ref=e47] [cursor=pointer]:
+          - /url: https://zuplo.link/json-server-web
+          - img "Zuplo" [ref=e48]
+        - link [ref=e49] [cursor=pointer]:
+          - /url: https://serpapi.com/?utm_source=typicode
+          - img "SerpApi" [ref=e50]
+        - link "Your company logo here" [ref=e51] [cursor=pointer]:
+          - /url: https://github.com/sponsors/typicode
+    - generic [ref=e52]:
+      - heading "Guide" [level=2] [ref=e53]
+      - paragraph [ref=e54]:
+        - text: Examples use the
+        - link "Fetch API" [ref=e55] [cursor=pointer]:
+          - /url: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+        - text: ", but any HTTP client works."
+      - tablist "Examples" [ref=e56]:
+        - tab "Get" [selected] [ref=e57]
+        - tab "List" [ref=e58]
+        - tab "Create" [ref=e59]
+        - tab "Update" [ref=e60]
+        - tab "Patch" [ref=e61]
+        - tab "Delete" [ref=e62]
+        - tab "Filter" [ref=e63]
+        - tab "Nested" [ref=e64]
+      - tabpanel "Get" [ref=e65]:
+        - generic [ref=e66]:
+          - code [ref=e68]:
+            - generic [ref=e69]: fetch('https://jsonplaceholder.typicode.com/posts/1')
+            - generic [ref=e70]: .then(response => response.json())
+            - generic [ref=e71]: .then(json => console.log(json))
+          - button "Copy to clipboard" [ref=e72]
+        - paragraph [ref=e77]: Response
+        - code [ref=e79]:
+          - generic [ref=e80]: "{"
+          - generic [ref=e81]: "\"userId\": 1,"
+          - generic [ref=e82]: "\"id\": 1,"
+          - generic [ref=e83]: "\"title\": \"sunt aut facere repellat provident occaecati excepturi optio reprehenderit\","
+          - generic [ref=e84]: "\"body\": \"quia et suscipit\\nsuscipit recusandae consequuntur expedita et cum\\nreprehenderit molestiae ut ut quas totam\\nnostrum rerum est autem sunt rem eveniet architecto\""
+          - generic [ref=e85]: "}"
+    - generic [ref=e86]:
+      - heading "Resources" [level=2] [ref=e87]
+      - paragraph [ref=e88]: JSONPlaceholder comes with a set of 6 common resources.
+      - table [ref=e89]:
+        - rowgroup [ref=e90]:
+          - row [ref=e91]:
+            - cell [ref=e92]:
+              - link "/posts" [ref=e93] [cursor=pointer]:
+                - /url: /posts
+            - cell "100 posts" [ref=e94]
+          - row [ref=e95]:
+            - cell [ref=e96]:
+              - link "/comments" [ref=e97] [cursor=pointer]:
+                - /url: /comments
+            - cell "500 comments" [ref=e98]
+          - row [ref=e99]:
+            - cell [ref=e100]:
+              - link "/albums" [ref=e101] [cursor=pointer]:
+                - /url: /albums
+            - cell "100 albums" [ref=e102]
+          - row [ref=e103]:
+            - cell [ref=e104]:
+              - link "/photos" [ref=e105] [cursor=pointer]:
+                - /url: /photos
+            - cell "5000 photos" [ref=e106]
+          - row [ref=e107]:
+            - cell [ref=e108]:
+              - link "/todos" [ref=e109] [cursor=pointer]:
+                - /url: /todos
+            - cell "200 todos" [ref=e110]
+          - row [ref=e111]:
+            - cell [ref=e112]:
+              - link "/users" [ref=e113] [cursor=pointer]:
+                - /url: /users
+            - cell "10 users" [ref=e114]
+      - paragraph [ref=e115]:
+        - text: "Resources have relations. For example: posts have many comments, albums have many photos. See"
+        - link "nested routes" [ref=e116] [cursor=pointer]:
+          - /url: "#nested"
+        - text: for the full list.
+    - generic [ref=e117]:
+      - heading "Routes" [level=2] [ref=e118]
+      - paragraph [ref=e119]: All HTTP methods are supported. You can use http or https for your requests.
+      - table [ref=e120]:
+        - rowgroup [ref=e121]:
+          - row [ref=e122]:
+            - cell "GET" [ref=e123]
+            - cell [ref=e124]:
+              - link "/posts" [ref=e125] [cursor=pointer]:
+                - /url: /posts
+          - row [ref=e126]:
+            - cell "GET" [ref=e127]
+            - cell [ref=e128]:
+              - link "/posts/1" [ref=e129] [cursor=pointer]:
+                - /url: /posts/1
+          - row [ref=e130]:
+            - cell "GET" [ref=e131]
+            - cell [ref=e132]:
+              - link "/posts/1/comments" [ref=e133] [cursor=pointer]:
+                - /url: /posts/1/comments
+          - row [ref=e134]:
+            - cell "GET" [ref=e135]
+            - cell [ref=e136]:
+              - link "/comments?postId=1" [ref=e137] [cursor=pointer]:
+                - /url: /comments?postId=1
+          - row [ref=e138]:
+            - cell "POST" [ref=e139]
+            - cell "/posts" [ref=e140]
+          - row [ref=e141]:
+            - cell "PUT" [ref=e142]
+            - cell "/posts/1" [ref=e143]
+          - row [ref=e144]:
+            - cell "PATCH" [ref=e145]
+            - cell "/posts/1" [ref=e146]
+          - row [ref=e147]:
+            - cell "DELETE" [ref=e148]
+            - cell "/posts/1" [ref=e149]
+    - generic [ref=e150]:
+      - heading "Need your own data?" [level=2] [ref=e151]
+      - paragraph [ref=e152]:
+        - link "Mockend" [ref=e153] [cursor=pointer]:
+          - /url: https://mockend.com
+        - text: gives you a fake API per developer, agent or feature, from a single file in your GitHub repo.
+  - contentinfo [ref=e154]:
+    - paragraph [ref=e155]:
+      - text: Coded and maintained with ❤️ by
+      - link "typicode" [ref=e156] [cursor=pointer]:
+        - /url: https://github.com/typicode
+      - text: © 2013 - today. You can
+      - link "sponsor this project" [ref=e157] [cursor=pointer]:
+        - /url: https://github.com/sponsors/typicode
+      - text: .

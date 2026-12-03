@@ -1,0 +1,93 @@
+- generic [active] [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - banner [ref=f3e95]:
+      - generic [ref=f3e96]:
+        - generic [ref=f3e97]:
+          - img "logo" [ref=f3e99]
+          - generic [ref=f3e100]:
+            - generic [ref=f3e101]: superadmin
+            - generic [ref=f3e102]: "CMS : Unii Recycle"
+        - generic [ref=f3e103]:
+          - generic "เปลี่ยนเป็นโหมดมืด" [ref=f3e105] [cursor=pointer]:
+            - switch [ref=f3e106]
+          - generic [ref=f3e109]:
+            - button "บริษัท ยูนี่ ออนไลน์ จำกัด-JTE siwatsaengthong-super@gmail.com stgv2.0.1(65) บริษัท ยูนี่ ออนไลน์ จำกัด-JTE" [ref=f3e110] [cursor=pointer]:
+              - generic [ref=f3e111]:
+                - generic "บริษัท ยูนี่ ออนไลน์ จำกัด-JTE" [ref=f3e112]
+                - generic "siwatsaengthong-super@gmail.com" [ref=f3e113]
+                - generic [ref=f3e114]: stgv2.0.1(65)
+              - img "บริษัท ยูนี่ ออนไลน์ จำกัด-JTE" [ref=f3e117]
+            - button "ออกจากระบบ" [ref=f3e118] [cursor=pointer]
+    - generic [ref=f3e121]:
+      - button "close drawer" [ref=f3e123] [cursor=pointer]
+      - separator [ref=f3e126]
+      - list [ref=f3e127]:
+        - link "หน้าหลัก" [ref=f3e129] [cursor=pointer]:
+          - /url: /superadmin/cms/dashboard
+        - generic [ref=f3e135]:
+          - listitem [ref=f3e136]: ข้อมูลหลัก (Master Data)
+          - link "การจัดการผู้ดูแลระบบ" [ref=f3e137] [cursor=pointer]:
+            - /url: /superadmin/cms/admin
+          - button "การจัดการผู้ใช้งาน" [ref=f3e144] [cursor=pointer]
+          - button "การจัดการสินค้า" [ref=f3e153] [cursor=pointer]
+          - link "การจัดการโปรโมชั่น" [ref=f3e161] [cursor=pointer]:
+            - /url: /superadmin/cms/promotions
+          - link "การจัดการเช็กอินรับรางวัล" [ref=f3e167] [cursor=pointer]:
+            - /url: /superadmin/cms/check-in-rewards
+          - link "การจัดการภารกิจ" [ref=f3e173] [cursor=pointer]:
+            - /url: /superadmin/cms/missions
+          - link "การจัดการแบบสอบถาม" [ref=f3e179] [cursor=pointer]:
+            - /url: /superadmin/cms/surveys
+        - generic [ref=f3e185]:
+          - listitem [ref=f3e186]: ข้อมูลออเดอร์
+          - button "รายการออเดอร์" [ref=f3e187] [cursor=pointer]
+        - generic [ref=f3e195]:
+          - listitem [ref=f3e196]: ข้อมูลสินค้า
+          - link "คลังสินค้า" [ref=f3e197] [cursor=pointer]:
+            - /url: /superadmin/cms/stocks
+        - generic [ref=f3e203]:
+          - listitem [ref=f3e204]: ข้อมูลยูนี่คลับ
+          - link "ยูนี่คลับ" [ref=f3e205] [cursor=pointer]:
+            - /url: /superadmin/cms/member-club
+        - generic [ref=f3e211]:
+          - listitem [ref=f3e212]: ข้อมูลโปรโมชั่น
+          - button "โปรโมชั่น" [ref=f3e213] [cursor=pointer]
+          - link "ชิงโชค" [ref=f3e221] [cursor=pointer]:
+            - /url: /superadmin/cms/promotion/LuckyDraw_6a759a72a486757d62db01d3
+        - generic [ref=f3e227]:
+          - listitem [ref=f3e228]: ข้อมูลรายงาน
+          - button "ภาษี" [ref=f3e229] [cursor=pointer]
+        - generic [ref=f3e237]:
+          - listitem [ref=f3e238]: ข้อมูลแบนเนอร์
+          - button "การจัดการแบนเนอร์" [ref=f3e239] [cursor=pointer]
+        - generic [ref=f3e247]:
+          - listitem [ref=f3e248]: ข้อมูลสิทธิประโยชน์
+          - button "สิทธิประโยชน์" [ref=f3e249] [cursor=pointer]
+        - generic [ref=f3e257]:
+          - listitem [ref=f3e258]: ข้อมูลรายงาน
+          - button "รายงานประจำวัน" [ref=f3e259] [cursor=pointer]
+        - generic [ref=f3e267]:
+          - listitem [ref=f3e268]: ข้อมูลข่าวสาร
+          - link "ฟีดข่าวสาร" [ref=f3e269] [cursor=pointer]:
+            - /url: /superadmin/cms/feed
+          - link "ประกาศแจ้งข่าวสาร" [ref=f3e276] [cursor=pointer]:
+            - /url: /superadmin/cms/announcements
+    - main [ref=f3e282]:
+      - generic [ref=f3e284]:
+        - navigation "breadcrumb" [ref=f3e285]:
+          - list [ref=f3e286]:
+            - listitem [ref=f3e287]: ระบบ
+            - listitem [aria-hidden] [ref=f3e288]: /
+            - listitem [ref=f3e289]: หน้าหลัก
+        - tablist "tabs dashboard" [ref=f3e293]:
+          - tab [selected] [ref=f3e294] [cursor=pointer]
+          - tab [ref=f3e297] [cursor=pointer]
+          - tab [ref=f3e300] [cursor=pointer]
+        - separator [ref=f3e304]
+        - tabpanel [ref=f3e305]:
+          - group "Type chart button group" [ref=f3e311]:
+            - button [ref=f3e312] [cursor=pointer]
+            - button [ref=f3e315] [cursor=pointer]
+  - alert [ref=f3e342]:
+    - generic [ref=f3e346]: ยืนยันรหัสสำเร็จ
+  - alert [ref=f3e1]: SUPERADMIN | Unii Recycle

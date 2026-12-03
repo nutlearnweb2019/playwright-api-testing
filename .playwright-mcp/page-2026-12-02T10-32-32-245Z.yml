@@ -1,0 +1,33 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - banner [ref=e5]: "stg : v2.0.1(65)"
+    - main [ref=e6]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - img "Image" [ref=e12]
+          - generic [ref=e13]:
+            - heading "superadmin" [level=2] [ref=e14]
+            - heading "เข้าสู่ระบบ" [level=2] [ref=e15]
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - generic [ref=e35]:
+              - generic: อีเมล
+              - generic [ref=e36]:
+                - textbox "อีเมล" [ref=e37]
+                - button "username" [ref=e39] [cursor=pointer]
+                - group [aria-hidden]:
+                  - generic: อีเมล
+            - generic [ref=e42]:
+              - generic: รหัสผ่าน
+              - generic [ref=e43]:
+                - textbox "รหัสผ่าน" [ref=e44]
+                - button "แสดงรหัสผ่าน" [ref=e46] [cursor=pointer]
+                - group [aria-hidden]:
+                  - generic: รหัสผ่าน
+            - generic [ref=e49]:
+              - button "เข้าสู่ระบบ" [disabled]
+          - generic [ref=e27]:
+            - separator [ref=e28]:
+              - generic [ref=e29]: หรือลงชื่อเข้าใช้ด้วย
+            - button "เบอร์โทรศัพท์" [active] [ref=e50] [cursor=pointer]
+  - alert [ref=e1]
